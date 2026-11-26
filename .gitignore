@@ -5,4 +5,4 @@ node_modules/
 server/storage/
 playwright-report/
 test-results/
-.DS_Store
+
